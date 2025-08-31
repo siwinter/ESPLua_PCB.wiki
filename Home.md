@@ -2,4 +2,4 @@ Das Projekt entwickelt mit KiCAD die Leiterplatte eines Entwicklungsboards für 
 Sämtliche Pins des Boards sind auf Steckülätze herauseführt, wodurch kleinere Sensoren einfach angeschlossen werden können.
 Zusätzlich gibt es (ab Version 0.2 zwei) Steckplätze für Erweiterungsplatinen im D1 mini-Format.
 
-Die Stromversorgung des Systems erfolgt entweder über den USB-Anschluß des augesteckten Computerboards oder über ein externes Netzgerät, das die notwendigen 5V liefert. Schließlich ist auch die Möglichkeit vorgesehen, das Board aus dem 230V Stromnetz zu betreibe 
+Die Stromversorgung des Systems erfolgt entweder über den USB-Anschluß des aufgesteckten Computerboards oder über ein externes Netzgerät, das die notwendigen 5V liefert. Schließlich ist auch die Möglichkeit vorgesehen, das Board aus dem 230V Stromnetz zu betreibe 
