@@ -1,0 +1,2 @@
+Die kleine, in Version 0.2 eigeführte Platine besteht aus zwei MOSFET-Schaltern, die über die am Gate angeschalteten 100 Ohm Widerstände direkt vom ESP32 angesteuert werden.
+Sie sollen z.B. als Dimmer für LED-Streifen dienen.
